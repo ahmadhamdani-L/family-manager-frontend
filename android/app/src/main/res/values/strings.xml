@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FamSpace</string>
+    <string name="title_activity_main">FamSpace</string>
+    <string name="package_name">com.famspace.app</string>
+    <string name="custom_url_scheme">com.famspace.app</string>
+</resources>
